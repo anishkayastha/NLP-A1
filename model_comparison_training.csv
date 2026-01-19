@@ -1,0 +1,5 @@
+Model,Window Size,Training Loss,Training Time (s),Syntactic Accuracy (%),Semantic Accuracy (%)
+Skipgram,2,5.116783065119325,54.656250953674316,0.0,0.0
+Skipgram (NEG),2,1.8875716886704252,32.92170310020447,0.0,0.0
+GloVe,2,0.006366454576717988,1.4011530876159668,0.0,0.0
+GloVe (Gensim),-,-,-,20.0,100.0
